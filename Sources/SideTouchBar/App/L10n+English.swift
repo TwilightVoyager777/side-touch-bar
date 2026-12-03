@@ -399,7 +399,7 @@ extension L10n {
         "触屏": "Touch",
         "危险操作需要长按（锁屏、删除、总是允许…）": "Hold to confirm risky buttons (lock, delete, always allow…)",
         "按住连续触发（音量、缩放、快进…）": "Repeat while held (volume, zoom, skip…)",
-        "从边缘滑入唤出、在栏上往外滑收起": "Swipe in from the edge to show, swipe out on the bar to hide",
+        "在栏上往外滑收起": "Swipe out across the bar to hide it",
         "在输入框里自动显示文字编辑页": "Show the text page while typing in a text field",
         "控制条上的亮度、音量、键盘背光：点一下打开滑条，按住上下拖动直接调节。文字编辑页的触控区可以像 iPhone 按住空格键那样拖动光标。":
             "Brightness, volume and keyboard brightness in the control strip: tap for a slider, or press and drag up/down. The text page's pad moves the cursor like holding the space bar on iPhone.",
@@ -408,7 +408,7 @@ extension L10n {
         "显示方式": "Show Bar",
         "一直显示": "Always Show",
         "指针或手指离开后收起，只在边缘留一条把手。": "Slides away when the pointer or your finger leaves, leaving a handle at the edge.",
-        "侧边栏不会自己收起。在栏上往外滑可以临时收起，从边缘滑入或点把手再显示。": "The bar stays out. Swipe out across it to tuck it away for now; swipe in from the edge or tap the handle to bring it back.",
+        "侧边栏不会自己收起。在栏上往外滑可以临时收起，点把手或把指针移到边缘再显示。": "The bar stays out. Swipe out across it to tuck it away for now; tap the handle or move the pointer to the edge to bring it back.",
         "闲置后收起": "Hide When Idle",
         "从不": "Never",
         "自定义控制条": "Customize Control Strip",

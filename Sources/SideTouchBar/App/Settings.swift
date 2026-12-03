@@ -165,7 +165,7 @@ final class Settings: ObservableObject {
         didSet { defaults.set(touchRepeat, forKey: Keys.touchRepeat) }
     }
 
-    /// Swipe in from the edge to reveal, swipe out on the bar to hide.
+    /// Swipe out across the bar to hide it.
     @Published var touchEdgeSwipe: Bool {
         didSet { defaults.set(touchEdgeSwipe, forKey: Keys.touchEdgeSwipe) }
     }

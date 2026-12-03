@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Removed swiping in from the screen edge to show the bar: on a touch MacBook Pro, macOS keeps touches at the very edge for itself, so the swipe never reached the app. Move the pointer to the edge to show it instead. Swiping out across the bar to hide it still works.
+
 ## 0.1.0 — first public release
 
 - Vertical Touch Bar on the right screen edge in Liquid Glass: esc, app controls and the Control Strip, with the Touch Bar's display modes, fn-hold behavior and F-key apps.

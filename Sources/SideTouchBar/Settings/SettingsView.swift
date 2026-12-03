@@ -125,7 +125,7 @@ struct GeneralSettingsView: View {
             Section {
                 Toggle(tr("危险操作需要长按（锁屏、删除、总是允许…）"), isOn: $settings.touchConfirm)
                 Toggle(tr("按住连续触发（音量、缩放、快进…）"), isOn: $settings.touchRepeat)
-                Toggle(tr("从边缘滑入唤出、在栏上往外滑收起"), isOn: $settings.touchEdgeSwipe)
+                Toggle(tr("在栏上往外滑收起"), isOn: $settings.touchEdgeSwipe)
                 Toggle(tr("在输入框里自动显示文字编辑页"), isOn: $settings.touchAutoTextPage)
             } header: {
                 Text(tr("触屏"))
@@ -151,7 +151,7 @@ struct GeneralSettingsView: View {
             } footer: {
                 Text(settings.autoHide
                     ? tr("指针或手指离开后收起，只在边缘留一条把手。")
-                    : tr("侧边栏不会自己收起。在栏上往外滑可以临时收起，从边缘滑入或点把手再显示。"))
+                    : tr("侧边栏不会自己收起。在栏上往外滑可以临时收起，点把手或把指针移到边缘再显示。"))
                     .foregroundStyle(.secondary)
             }
 

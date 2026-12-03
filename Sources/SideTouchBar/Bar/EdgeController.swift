@@ -154,16 +154,11 @@ final class EdgeController {
     // MARK: - Swipes
 
     private func trackSwipe(at point: NSPoint, type: NSEvent.EventType) {
-        guard let screen else { return }
         let result = swipe.handle(
-            type, at: point, screen: screen.frame, bar: barRect,
+            type, at: point, bar: barRect,
             isExpanded: state.isExpanded, isInteracting: state.isInteracting
         )
-        switch result {
-        case .reveal: expand()
-        case .hide: forceCollapse()
-        case .none: break
-        }
+        if result == .hide { forceCollapse() }
     }
 
     private func isOnHandle(_ point: NSPoint) -> Bool {

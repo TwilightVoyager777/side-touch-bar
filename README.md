@@ -45,7 +45,7 @@ Slide to set brightness. Tap to approve Claude Code. Music, video and code each 
 - **Context-aware buttons** for browsers, IDEs, terminals, Apple apps — and custom buttons for anything else.
 - **Playback controls in one style for every app**, from YouTube in a browser to IINA and Spotify.
 - **Built for AI coding** — approve Claude Code prompts from the bar, see which agent needs you, talk to write prompts.
-- **Designed for touch** — 8.8 mm targets, hold-to-confirm, hold-to-repeat, press-and-slide, edge swipes.
+- **Designed for touch** — 8.8 mm targets, hold-to-confirm, hold-to-repeat, press-and-slide, swipe out to hide.
 - **Native and lightweight** — Swift and SwiftUI, no network access, pauses its work while hidden.
 
 ## Installation
@@ -89,7 +89,7 @@ On first launch, **Settings › Start** walks you through permissions, the inter
 
 | To | With a mouse | With touch |
 |---|---|---|
-| Show the bar | Move the pointer to the screen edge | Swipe in from the edge, or tap the handle |
+| Show the bar | Move the pointer to the screen edge | Move the pointer to the screen edge (macOS keeps touches at the very edge for itself) |
 | Hide the bar | Move away (or wait) | Swipe outward across the bar |
 | Adjust brightness or volume | Click for a slider | Press the icon and drag up or down |
 | Repeat volume, zoom, skip… | Hold the button | Hold the button |
@@ -136,7 +136,7 @@ When the frontmost app plays video or music, the app controls become one consist
 - **Hold to confirm** for risky actions: lock, sleep, delete, close tab, Git push, *always allow*.
 - **Hold to repeat** for volume, brightness, zoom, skip and undo.
 - **Text page** while typing: an iPhone-style cursor pad, select and by-word toggles, select all, delete word, copy, paste, undo.
-- **Edge swipes** to show and hide the bar.
+- **Swipe to hide** — swipe out across the bar to tuck it away.
 
 ### Customization
 
